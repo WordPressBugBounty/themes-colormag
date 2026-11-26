@@ -3,7 +3,7 @@
         'name' => 'themegrill/colormag',
         'pretty_version' => 'dev-master',
         'version' => 'dev-master',
-        'reference' => '381861596021be614fad7fc09c9f1d2954e9c26d',
+        'reference' => 'a8ca7c6b88ee2ceef13008637ea0c380addecaaa',
         'type' => 'theme',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'themegrill/colormag' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => '381861596021be614fad7fc09c9f1d2954e9c26d',
+            'reference' => 'a8ca7c6b88ee2ceef13008637ea0c380addecaaa',
             'type' => 'theme',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
