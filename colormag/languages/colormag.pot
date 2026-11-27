@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License, version 3 (GPLv3).
 msgid ""
 msgstr ""
-"Project-Id-Version: ColorMag 4.2.9\n"
+"Project-Id-Version: ColorMag 4.2.11\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/colormag\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-26T07:12:40+00:00\n"
+"POT-Creation-Date: 2026-11-27T11:54:45+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: colormag\n"
@@ -132,39 +132,39 @@ msgstr ""
 msgid "Failed to read changelog."
 msgstr ""
 
-#: inc/admin/class-colormag-contribution.php:95
+#: inc/admin/class-colormag-contribution.php:81
 msgid "Why are you switching away from ColorMag?"
 msgstr ""
 
-#: inc/admin/class-colormag-contribution.php:104
+#: inc/admin/class-colormag-contribution.php:90
 msgid "I found a better theme"
 msgstr ""
 
-#: inc/admin/class-colormag-contribution.php:105
+#: inc/admin/class-colormag-contribution.php:91
 msgid "What's the theme's name?"
 msgstr ""
 
-#: inc/admin/class-colormag-contribution.php:108
+#: inc/admin/class-colormag-contribution.php:94
 msgid "I couldn't get the theme to look like the demo"
 msgstr ""
 
-#: inc/admin/class-colormag-contribution.php:109
+#: inc/admin/class-colormag-contribution.php:95
 msgid "What problem did you experience?"
 msgstr ""
 
-#: inc/admin/class-colormag-contribution.php:112
+#: inc/admin/class-colormag-contribution.php:98
 msgid "I no longer need it"
 msgstr ""
 
-#: inc/admin/class-colormag-contribution.php:113
+#: inc/admin/class-colormag-contribution.php:99
 msgid "If you could improve one thing, what would it be?"
 msgstr ""
 
-#: inc/admin/class-colormag-contribution.php:116
+#: inc/admin/class-colormag-contribution.php:102
 msgid "It has a compatibility issue with a plugin"
 msgstr ""
 
-#: inc/admin/class-colormag-contribution.php:117
+#: inc/admin/class-colormag-contribution.php:103
 msgid "What plugin caused the issue?"
 msgstr ""
 
